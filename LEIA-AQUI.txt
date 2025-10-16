@@ -1,0 +1,66 @@
+═══════════════════════════════════════════════════════
+   📦 DEPLOY-FINAL.ZIP (306 KB)
+═══════════════════════════════════════════════════════
+
+✅ CONTEÚDO DO ARQUIVO:
+
+📁 dist/                    ← PASTA COM BUILD PRONTO
+   📁 public/
+      📁 assets/           ← CSS e JS minificados
+         - index.js        
+         - index.css       
+      📁 icons/            ← Ícones PWA
+      - index.html         ← Página principal
+      - manifest.json      ← Configuração PWA
+      - sw.js              ← Service Worker
+   - index.js              ← Servidor (opcional)
+
+📄 vercel.json             ← Configuração Vercel
+📄 .gitignore              
+
+───────────────────────────────────────────────────────
+   🚀 COMO FAZER DEPLOY
+───────────────────────────────────────────────────────
+
+MÉTODO 1: UPLOAD DIRETO (Mais Fácil)
+─────────────────────────────────────
+
+1. Baixe "deploy-final.zip"
+2. Extraia a pasta
+3. Acesse: https://vercel.com
+4. Login (GitHub, Google ou Email)
+5. Clique em "Add New" → "Project"
+6. Arraste a PASTA EXTRAÍDA
+7. Nome: estufa-gag
+8. Clique em "Deploy"
+9. Pronto! ✅
+
+MÉTODO 2: VIA GITHUB
+─────────────────────────────────────
+
+1. Extraia o arquivo
+2. Vá em: https://github.com
+3. Crie novo repositório
+4. Arraste os arquivos para o GitHub
+5. Vá em: https://vercel.com
+6. Importe o repositório
+7. Deploy automático! ✅
+
+───────────────────────────────────────────────────────
+   📋 IMPORTANTE
+───────────────────────────────────────────────────────
+
+✓ Build já pronto (pasta dist/)
+✓ Vercel detecta automaticamente
+✓ Deploy em 1-2 minutos
+✓ URL final: https://seu-projeto.vercel.app
+
+───────────────────────────────────────────────────────
+   🆘 PROBLEMAS?
+───────────────────────────────────────────────────────
+
+• Site em branco? → Aguarde 2 min e recarregue
+• Erro 404? → Vercel.json está incluído
+• Pasta dist não aparece? → Confira se extraiu certo
+
+═══════════════════════════════════════════════════════
